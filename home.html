@@ -3,9 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin's Portfolio</title>
+    <title>Kevin Wu UX Portfolio</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Title</h1>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="site-name" href="home.html">Kevin (Jinghan) Wu</a>
+        <nav aria-label="Main navigation">
+            <a href="#projects">Design</a>
+            <a href="#about">About</a>
+            <a href="#contact">Resume</a>
+        </nav>
+    </header>
+
+    
+    <main id="main-content">
+        <!-- Intro -->
+        <section class="intro" id="about" aria-labelledby="intro-title">
+            <div>
+                <h1 id="intro-title">UX designer grounded in <span>user research</span> and <span>design systems</span>, hands-on with <span>user interviews</span> and <span>usability testing</span>, informed by a background in <span>accessibility</span>.</h1>
+                <p class="experience">Curr. Digital Accessibility Specialist @ U-M Library<br>Prev. UX Intern @ Yale University</p>
+            </div>
+            <!-- <div class="featured-project">
+                <div class="report-placeholder" aria-hidden="true">
+                    <div class="report-cover">YaleSites<br><strong>UX report</strong></div>
+                </div>
+                <h2>YaleSites UX report</h2>
+                <p>27 pages from 9 interviews and 8 usability tests.</p>
+                <a href="#yalesites">See the project</a>
+            </div> -->
+        </section>
+
+        <!-- Projects -->
+        <section class="projects" id="projects" aria-label="Selected projects">
+            <article class="project" id="yalesites">
+                <div class="project-copy">
+                    <p class="project-role">UX Intern at Yale University</p>
+                    <h2>YaleSites</h2>
+                    <p>Led UX research with 9 user interviews and 8 usability tests, producing a 27-page UX report and an AI Chatbot Response Comparator.</p>
+                </div>
+                <div class="project-image yale"><span>YaleSites report cover and Response Comparator screen</span></div>
+            </article>
+
+            <article class="project" id="finbuddy">
+                <div class="project-copy">
+                    <p class="project-role">Course project, University of Michigan</p>
+                    <h2>FinBuddy</h2>
+                    <p>A token-based design system and responsive interfaces for a financial literacy e-commerce concept.</p>
+                </div>
+                <div class="project-image finbuddy"><span>FinBuddy token sheet and responsive screens</span></div>
+            </article>
+
+            <article class="project" id="vibeat">
+                <div class="project-copy">
+                    <p class="project-role">Founding UX Designer</p>
+                    <h2>ViBeat</h2>
+                    <p>A nightlife platform for booking and managing events, designed for venues and guests alike.</p>
+                </div>
+                <div class="project-image vibeat"><span>ViBeat booking flow and venue dashboard</span></div>
+            </article>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div>
+                <h2 id="contact-title">You scrolled this far.<br>We should probably talk.</h2>
+                <p>Get in touch.</p>
+            </div>
+            <div class="contact-details">
+                <h3>Kevin (Jinghan) Wu</h3>
+                <p>University of Michigan<br>School of Information</p>
+                <p>Current: Digital Accessibility Specialist, U-M Library<br>Previous: UX Intern, Yale University</p>
+                <p><a href="mailto:kevinwuu@umich.edu">kevinwuu@umich.edu</a></p>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
