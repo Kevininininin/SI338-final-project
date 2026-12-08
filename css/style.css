@@ -1,11 +1,26 @@
-/* General styles */
+/* Color tokens for a simple design system*/
+:root {
+    --text-primary: #212121;
+    --text-heading: #5e5e5e;
+    --text-muted: #66645f;
+    --text-light: #ffffff;
+    --text-underline: #dcdcdc;
+
+    --button-default: #212121;
+    --button-hover: #757575;
+
+    --bg-page: #ffffff;
+    --bg-yale: #38435d;
+    --bg-subtitleready: #5d8d61;
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
-    background: #f6f4ef;
-    color: #22211f;
+    background: var(--bg-page);
+    color: var(--text-primary);
     font-family: Arial, sans-serif;
     line-height: 1.5;
 }
@@ -51,7 +66,7 @@ a:focus-visible {
 }
 
 .site-name {
-    font-family: Georgia, serif;
+    font-family: "Platypi", serif;
     font-size: 18px;
 }
 
@@ -75,44 +90,45 @@ nav a:hover, .featured-project a:hover {
 }
 
 h1, h2, h3 {
-    font-family: Georgia, serif;
+    font-family: "Platypi", serif;
     font-weight: normal;
 }
 
 h1 {
-    color: #706e68;
+    color: var(--text-heading);
     font-size: clamp(30px, 3.2vw, 44px);
     line-height: 1.18;
 }
 
 h1 span {
     text-decoration: underline;
-    text-decoration-color: #aaa79f;
+    text-decoration-color: var(--text-underline);
     text-underline-offset: 5px;
 }
 
 .experience {
     margin-top: 35px;
-    color: #66645f;
+    color: var(--text-muted);
     font-size: 14px;
+    line-height: 1.5em;
 }
 
 .report-placeholder {
     display: grid;
     place-items: center;
     min-height: 260px;
-    background: radial-gradient(ellipse, #e6e5e3 0%, #f6f4ef 70%);
+    background: radial-gradient(ellipse, #e6e5e3 0%, var(--bg-page) 70%);
 }
 
-.report-cover {
+/* .report-cover {
     width: 160px;
     height: 200px;
     padding: 25px 18px;
     background: #8791a3;
-    color: white;
+    color: var(--text-light);
     font-family: Georgia, serif;
     font-size: 20px;
-}
+} */
 
 .featured-project h2 {
     margin-top: 12px;
@@ -121,7 +137,7 @@ h1 span {
 }
 
 .featured-project p, .featured-project a {
-    color: #66645f;
+    color: var(--text-muted);
     font-size: 12px;
 }
 
@@ -144,18 +160,35 @@ h1 span {
 }
 
 .project-copy h2 {
-    margin: 2px 0 14px;
+    margin: 6px 0 14px;
     font-size: 32px;
     line-height: 1.1;
 }
 
 .project-copy p {
-    color: #66645f;
+    color: var(--text-muted);
     font-size: 14px;
 }
 
 .project-copy .project-role {
-    font-size: 12px;
+    font-size: 14px;
+    font-weight: 400;
+    /* font-family: "Platypi", serif; */
+}
+
+.project-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 11px 22px;
+    border-radius: 999px;
+    background: var(--button-default);
+    color: var(--text-light);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.project-button:hover {
+    background: var(--button-hover);
 }
 
 .project-image {
@@ -164,20 +197,16 @@ h1 span {
     min-height: 220px;
     padding: 18px;
     border-radius: 12px;
-    color: #fff;
+    color: var(--text-light);
     font-size: 10px;
 }
 
 .yale {
-    background: #1c2d55;
+    background: var(--bg-yale);
 }
 
-.finbuddy {
-    background: #205144;
-}
-
-.vibeat {
-    background: #4b286d;
+.subtitleready {
+    background: var(--bg-subtitleready);
 }
 
 /* Contact section */
@@ -187,27 +216,22 @@ h1 span {
     gap: 28px;
     align-items: center;
     padding: 80px 0 40px;
-    background-color: #ded391;
+    border-top: 1px solid var(--text-muted);
 }
 
 .contact h2 {
-    font-size: 30px;
-    line-height: 1.15;
-}
-
-.contact > div > p {
-    margin-top: 20px;
-    color: #66645f;
-    font-size: 14px;
+    font-size: 26px;
+    line-height: 1.2;
 }
 
 .contact-details h3 {
     font-size: 22px;
+    padding: 0px 0px 5px 0px;
 }
 
-.contact-details p {
-    margin-top: 12px;
-    color: #66645f;
+.contact-details .contact-details-p {
+    margin-top: 8px;
+    color: var(--text-muted);
     font-size: 14px;
 }
 
@@ -221,9 +245,9 @@ h1 span {
     }
 
     .intro {
-        grid-template-columns: 3fr 2fr;
-        gap: 10%;
-        padding: 90px 0 110px;
+        grid-template-columns: 6fr 2fr;
+        gap: 5%;
+        padding: 90px 0px 180px 0px;
     }
 
     .projects {
@@ -251,4 +275,17 @@ h1 span {
     html {
         scroll-behavior: auto;
     }
+}
+
+
+
+/* About page */
+.about-content {
+    max-width: 700px;
+    padding: 80px 0 120px;
+}
+
+.about-content p {
+    margin-top: 24px;
+    color: var(--text-muted);
 }
