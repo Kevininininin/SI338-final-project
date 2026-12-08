@@ -76,7 +76,7 @@ nav {
     font-size: 13px;
 }
 
-nav a:hover, .featured-project a:hover {
+nav a:hover {
     text-decoration: underline;
 }
 
@@ -100,10 +100,15 @@ h1 {
     line-height: 1.18;
 }
 
-h1 span {
+#intro-title span {
     text-decoration: underline;
     text-decoration-color: var(--text-underline);
     text-underline-offset: 5px;
+}
+
+#intro-title span:hover {
+    color: var(--text-primary);
+    text-underline-offset: 7px;
 }
 
 .experience {
@@ -113,37 +118,22 @@ h1 span {
     line-height: 1.5em;
 }
 
-.report-placeholder {
-    display: grid;
-    place-items: center;
-    min-height: 260px;
-    background: radial-gradient(ellipse, #e6e5e3 0%, var(--bg-page) 70%);
+/* The color block appears when a topic is hovered. */
+.intro-preview {
+    display: none;
+    text-align: center;
 }
 
-/* .report-cover {
-    width: 160px;
-    height: 200px;
-    padding: 25px 18px;
-    background: #8791a3;
-    color: var(--text-light);
-    font-family: Georgia, serif;
-    font-size: 20px;
-} */
-
-.featured-project h2 {
-    margin-top: 12px;
-    font-size: 16px;
-    font-weight: bold;
-}
-
-.featured-project p, .featured-project a {
+.preview-prompt {
     color: var(--text-muted);
     font-size: 12px;
 }
 
-.featured-project a {
-    display: inline-block;
-    margin-top: 22px;
+.preview-image {
+    display: none;
+    width: 100%;
+    min-height: 260px;
+    border-radius: 12px;
 }
 
 /* Project rows */
@@ -248,6 +238,10 @@ h1 span {
         grid-template-columns: 6fr 2fr;
         gap: 5%;
         padding: 90px 0px 180px 0px;
+    }
+
+    .intro-preview {
+        display: block;
     }
 
     .projects {
