@@ -16,8 +16,8 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="site-header">
-        <a class="site-name" href="home.html">Kevin (Jinghan) Wu</a>
-        <nav aria-label="Main navigation">
+        <a class="site-name" href="home.html">Jinghan Kevin Wu</a>
+        <nav>
             <a href="#projects">Design</a>
             <a href="about.html">About</a>
             <a
@@ -25,27 +25,30 @@
         </nav>
     </header>
 
-    
+    <!-- avoid using aria tags -->
     <main id="main-content">
         <!-- Intro -->
-        <section class="intro" id="about" aria-labelledby="intro-title">
+        <section class="intro" id="about">
             <div>
                 <h1 id="intro-title">UX designer grounded in <span class="topic-research">user research</span> and <span class="topic-systems">design systems</span>, hands-on with <span class="topic-interviews">user interviews</span> and <span class="topic-testing">usability testing</span>, informed by a background in <span class="topic-accessibility">accessibility</span>.</h1>
                 <p class="experience">Curr. Digital Accessibility Specialist @ U-M Library<br>Prev. UX Intern @ Yale University</p>
             </div>
-            <div class="intro-preview" aria-hidden="true">
+            <div class="intro-preview">
                 <p class="preview-prompt">Hover over the underlined text to explore.</p>
                 <div class="preview-image"></div>
             </div>
         </section>
 
         <!-- Projects -->
-        <section class="projects" id="projects" aria-label="Selected projects">
+        <section class="projects" id="projects">
             <article class="project" id="yalesites">
                 <div class="project-copy">
-                    <p class="project-role">UX Intern @ Yale University</p>
+                    <div class="project-text">
                     <h2>YaleSites</h2>
+                    <p class="project-role">UX Intern @ Yale University</p>
                     <p>Led UX research with 9 user interviews and 8 usability tests, producing a 27-page UX report and an AI Chatbot Response Comparator.</p>
+                    </div>
+                    <!-- use title attribute -->
                     <a class="project-button" href="projects/yalesites.html">View project</a>
                 </div>
                 <div class="project-image yale"><span>YaleSites report cover and Response Comparator screen</span></div>
@@ -53,9 +56,11 @@
 
             <article class="project" id="subtitleready">
                 <div class="project-copy">
-                    <p class="project-role">Accessibility Specialist @ Umich Library</p>
+                    <div class="project-text">
                     <h2>SubtitleReady</h2>
+                    <p class="project-role">Accessibility Specialist @ Umich Library</p>
                     <p>Project details coming soon.</p>
+                    </div>
                     <a class="project-button" href="projects/subtitleready.html">View project</a>
                 </div>
                 <div class="project-image subtitleready"><span>SubtitleReady project preview coming soon</span></div>
@@ -63,7 +68,7 @@
         </section>
 
         <!-- Contact -->
-        <section class="contact" id="contact" aria-labelledby="contact-title">
+        <section class="contact" id="contact">
             <div>
                 <h2 id="contact-title">You scrolled this far, we should probably talk.</h2>
             </div>
