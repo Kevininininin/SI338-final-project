@@ -19,8 +19,8 @@ for (const span of spans) {
         prompt.hidden = true;
     });
 
-    span.addEventListener("mouseleave", function() {
+    // span.addEventListener("mouseleave", function() {
         // preview.hidden = true;
         // prompt.hidden = false;
-    });
+    // });
 }
